@@ -3,8 +3,8 @@
 # Hey, I'm Sharjil Zaidi 👋
 
 <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Cloud+%26+DevOps+Engineer;CI%2FCD+%7C+Docker+%7C+Kubernetes+%7C+IaC;Automating+Infrastructure+with+Ansible+%26+Terraform" alt="Typing SVG" />
-  
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=DevOps+Intern+(Illinois%2C+USA);CI%2FCD+%7C+Docker+%7C+Kubernetes+%7C+IaC;Automating+Infrastructure+with+Ansible+%26+Terraform" alt="Typing SVG" />
+    
 </a>
 
 <br/>
@@ -20,9 +20,9 @@
 ### 👨‍💻 About Me
 
 <div align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=1200&pause=400&color=4ADE80&background=0D1117&center=false&vCenter=true&repeat=false&width=600&height=30&lines=%24+whoami+%E2%80%94+Sharjil+Zaidi+%7C+Cloud+%26+DevOps+Engineer" alt="whoami" /><br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=1000&pause=300&color=38BDF8&background=0D1117&center=false&vCenter=true&multiline=true&repeat=false&width=600&height=135&lines=%24+cat+stack.txt;Cloud++++++%3A+Azure+%7C+AWS+%7C+Oracle+Cloud+(OCI);Automation+%3A+Terraform+%7C+Ansible+%7C+Bash+%7C+PowerShell;CI%2FCD++++++%3A+Azure+DevOps+%7C+GitHub+Actions;Containers+%3A+Docker+%7C+Kubernetes+%7C+Nomad+%7C+Consul;Monitoring+%3A+Grafana+%7C+Loki+%7C+Promtail" alt="stack" /><br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=14&duration=1200&pause=600&color=E879F9&background=0D1117&center=false&vCenter=true&repeat=false&width=600&height=30&lines=%24+echo+%24STATUS+%E2%86%92+Open+to+entry-level+Cloud+%2F+DevOps+roles+%F0%9F%9A%80" alt="status" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=15&duration=1200&pause=400&color=4ADE80&background=0D1117&center=false&vCenter=true&repeat=false&width=640&height=30&lines=%24+whoami+%E2%80%94+Sharjil+Zaidi+%7C+DevOps+Intern+(Illinois%2C+USA)" alt="whoami" /><br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=1000&pause=300&color=38BDF8&background=0D1117&center=false&vCenter=true&multiline=true&repeat=false&width=640&height=135&lines=%24+cat+stack.txt;Cloud++++++%3A+Azure+%7C+AWS+%7C+Oracle+Cloud+(OCI);Automation+%3A+Terraform+%7C+Ansible+%7C+Bash+%7C+PowerShell;CI%2FCD++++++%3A+Azure+DevOps+%7C+GitHub+Actions;Containers+%3A+Docker+%7C+Kubernetes+%7C+Nomad+%7C+Consul;Monitoring+%3A+Grafana+%7C+Loki+%7C+Promtail" alt="stack" /><br/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=14&duration=1200&pause=600&color=E879F9&background=0D1117&center=false&vCenter=true&repeat=false&width=640&height=30&lines=%24+echo+%24STATUS+%E2%86%92+Open+to+entry-level+Cloud+%2F+DevOps+roles+%F0%9F%9A%80" alt="status" />
 </div>
 
 ---
